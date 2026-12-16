@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Max Telegram Drive</title>
+  <style>
+    :root { color-scheme: light; --ink: #17202a; --muted: #536471; --line: #dfe6ec; --accent: #0b57d0; --bg: #f7f9fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+    main { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 64px 0 40px; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 0 0 18px; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.1; letter-spacing: -.03em; }
+    h2 { margin: 0 0 10px; font-size: 1.2rem; }
+    .lead { margin: 0 0 34px; color: var(--muted); font-size: 1.2rem; }
+    section, footer { margin: 0 0 18px; padding: 24px 26px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: var(--accent); font-weight: 600; }
+    code { padding: 2px 6px; background: #f0f4f8; border-radius: 5px; font-size: .9em; overflow-wrap: anywhere; }
+    footer { color: var(--muted); font-size: .92rem; }
+    .button { display: inline-block; margin-top: 6px; padding: 10px 16px; color: #fff; background: var(--accent); border-radius: 8px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Google Drive integration</p>
+    <h1>Max Telegram Drive</h1>
+    <p class="lead">A private Google Drive integration that lets the Max Telegram bot keep project files available across chat sessions.</p>
+
+    <section>
+      <h2>What this app does</h2>
+      <p>When the bot's operator connects a Google account, Max Telegram Drive creates and uses a dedicated workspace in Google Drive for project files. It stores uploaded originals, derived documents, exports, and verified manifests, then retrieves them when a permitted bot request needs them.</p>
+      <p>The app requests only the <code>https://www.googleapis.com/auth/drive.file</code> scope. This permits access to files and folders that the app creates or that are explicitly opened for it. It does not provide access to unrelated Google Drive content.</p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>Google Drive data is used only to provide the storage and retrieval features described above. It is not sold or used for advertising. To answer a user's request, the bot may send relevant file excerpts to the AI provider configured for that request.</p>
+      <a class="button" href="privacy.html">Read the Privacy Policy</a>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this integration or its privacy practices can be sent to <a href="mailto:shekhar1608@gmail.com">shekhar1608@gmail.com</a>.</p>
+    </section>
+
+    <footer>Max Telegram Drive is a personal integration for the Max Telegram bot and is not an official Google product.</footer>
+  </main>
+</body>
+</html>

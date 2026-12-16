@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Max Telegram Drive</title>
+  <style>
+    :root { color-scheme: light; --ink: #17202a; --muted: #536471; --line: #dfe6ec; --accent: #0b57d0; --bg: #f7f9fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+    main { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 56px 0 40px; }
+    h1 { margin: 0 0 6px; font-size: clamp(1.9rem, 5vw, 2.75rem); line-height: 1.15; letter-spacing: -.02em; }
+    h2 { margin: 0 0 8px; font-size: 1.15rem; }
+    .updated { margin: 0 0 28px; color: var(--muted); }
+    section, footer { margin: 0 0 16px; padding: 22px 24px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 5px; }
+    a { color: var(--accent); font-weight: 600; }
+    code { padding: 2px 6px; background: #f0f4f8; border-radius: 5px; font-size: .9em; overflow-wrap: anywhere; }
+    footer { color: var(--muted); font-size: .92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Max Telegram Drive · Effective December 16, 2026</p>
+
+    <section>
+      <h2>Scope</h2>
+      <p>This policy explains how Max Telegram Drive ("the app"), a personal Google Drive integration used by the Max Telegram bot, handles information obtained through Google APIs. The app is operated by the owner of the connected Google account and is not an official Google product.</p>
+    </section>
+
+    <section>
+      <h2>Google user data we access</h2>
+      <p>The app requests the <code>https://www.googleapis.com/auth/drive.file</code> scope. It can access only Google Drive files and folders that the app creates or that are explicitly opened for it. This includes:</p>
+      <ul>
+        <li>File contents that are uploaded or created in the app's project workspace;</li>
+        <li>File and folder metadata such as names, IDs, parent relationships, sizes, MIME types, and content hashes; and</li>
+        <li>OAuth access and refresh tokens needed to perform authorized Drive operations.</li>
+      </ul>
+      <p>The app does not use this scope to browse unrelated Drive content, and it does not request access to Gmail, Contacts, calendar, or other Google services.</p>
+    </section>
+
+    <section>
+      <h2>How we use Google user data</h2>
+      <p>Google Drive data is used only to provide the bot's project-storage functions: storing project files, reading them when needed for a permitted user request, organizing project revisions, verifying file integrity, and recovering archived project data. To answer a user's request, the bot may process file content and send relevant excerpts to the AI provider configured for that request.</p>
+    </section>
+
+    <section>
+      <h2>Sharing and disclosure</h2>
+      <p>We do not sell Google user data, use it for advertising, or share it with data brokers. Google Drive data may be processed by service providers that help operate the bot, such as the configured AI model provider, only as needed to deliver the requested feature. Information may also be disclosed if required by law or to protect the security and integrity of the service.</p>
+      <p>Max Telegram Drive's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    </section>
+
+    <section>
+      <h2>Storage, retention, and deletion</h2>
+      <p>Project files remain in the authorized Google Drive account until the account owner or the bot's archival process deletes them. OAuth tokens are stored only on the operator's server with restricted file permissions. You can revoke the app's Google access at any time from your Google Account permissions page; deleting files from Google Drive removes them from the app's available storage. Local copies are removed when no longer needed or when the app disconnects.</p>
+    </section>
+
+    <section>
+      <h2>Security</h2>
+      <p>Access tokens and refresh tokens are kept on the operator's server rather than in prompts or user-visible workspaces. Drive operations use authenticated Google APIs over HTTPS, with integrity checks for stored files. No method of storage or transmission is completely secure, so the app cannot guarantee absolute security.</p>
+    </section>
+
+    <section>
+      <h2>Changes and contact</h2>
+      <p>Material changes to this policy will be posted on this page with an updated effective date. Questions or requests about this policy can be sent to <a href="mailto:shekhar1608@gmail.com">shekhar1608@gmail.com</a>.</p>
+    </section>
+
+    <footer><a href="index.html">Back to Max Telegram Drive</a></footer>
+  </main>
+</body>
+</html>
